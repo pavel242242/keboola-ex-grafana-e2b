@@ -1,0 +1,1 @@
+Grafana Extractor short description
